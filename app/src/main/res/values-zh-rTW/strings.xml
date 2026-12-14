@@ -1379,6 +1379,8 @@ morphe_header_custom_dark.png
     <string name="settings_system_apk_download_helper_open_directly_description">略過下載說明並開啟信任的輔助程式</string>
     <string name="settings_system_apk_download_helper_auto_batch">自動批次下載 APK</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">檢查佇列中的每個應用程式支援修補的最新版本。如果尚未下載或版本過舊，則使用第一個受信任的輔助程式下載</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">自動下載未驗證的 APK</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">同時也會下載 Morphe 無法檢查簽名的 APK，因此無法偵測到經過修改的文件</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">此處沒有檔案</string>
     <string name="file_picker_read_error">無法讀取此目錄</string>

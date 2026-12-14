@@ -1379,6 +1379,8 @@ Information: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Hoppar över nedladdningsinstruktionerna och öppnar det betrodda hjälpprogrammet</string>
     <string name="settings_system_apk_download_helper_auto_batch">Ladda ner APK-filer automatiskt i batch</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Kontrollerar varje köad app efter den senaste versionen som dess patchar stöder och laddar ner den med den första betrodda hjälparen när den saknas eller är föråldrad</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Ladda ner obekräftade APK:er automatiskt</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Laddar även ner APK:er vars signatur Morphe inte kan kontrollera, så en modifierad fil skulle inte upptäckas</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Inga filer här</string>
     <string name="file_picker_read_error">Det går inte att läsa den här katalogen</string>

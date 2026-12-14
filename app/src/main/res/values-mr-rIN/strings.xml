@@ -1378,6 +1378,8 @@ morphe_header_custom_dark.png
     <string name="settings_system_apk_download_helper_open_directly_description">डाउनलोड सूचना वगळते आणि विश्वासार्ह हेल्पर उघडते</string>
     <string name="settings_system_apk_download_helper_auto_batch">बॅचमध्ये स्वयंचलितपणे APK डाउनलोड करा</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">रांगेतील प्रत्येक ॲपसाठी त्याच्या पॅचेसद्वारे समर्थित नवीनतम आवृत्ती तपासते आणि ती उपलब्ध नसल्यास किंवा जुनी असल्यास पहिल्या विश्वसनीय हेल्परद्वारे डाउनलोड करते</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">अपुष्ट APKs स्वयंचलितपणे डाउनलोड करा</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">असे APKs देखील डाउनलोड करते ज्यांची स्वाक्षरी Morphe तपासू शकत नाही, त्यामुळे सुधारित फाईल ओळखली जाणार नाही</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">येथे कोणतीही फाईल नाही</string>
     <string name="file_picker_read_error">ही निर्देशिका वाचता येत नाही</string>

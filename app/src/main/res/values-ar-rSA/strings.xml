@@ -1384,6 +1384,8 @@ morphe_adaptive_monochrome_custom.xml
     <string name="settings_system_apk_download_helper_open_directly_description">يتخطى تعليمات التنزيل ويفتح المساعد الموثوق</string>
     <string name="settings_system_apk_download_helper_auto_batch">تنزيل ملفات APK تلقائيًا في مجموعة</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">يفحص كل تطبيق في قائمة الانتظار بحثًا عن أحدث إصدار تدعمه التعديلات الخاصة به، ويقوم بتنزيله باستخدام أول مساعد موثوق عند فقدانه أو وجود إصدار أحدث</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">تنزيل ملفات APK غير المتحقق منها تلقائيًا</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">يقوم أيضًا بتنزيل ملفات APK التي لا يستطيع Morphe التحقق من توقيعها، لذا لن يتم اكتشاف الملفات المعدلة</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">لا توجد ملفات هنا</string>
     <string name="file_picker_read_error">لا يمكن قراءة هذا المجلد</string>

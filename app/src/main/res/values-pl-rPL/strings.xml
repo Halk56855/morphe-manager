@@ -1381,6 +1381,8 @@ Wymagane są następujące wymiary obrazów:
     <string name="settings_system_apk_download_helper_open_directly_description">Pomija instrukcje pobierania i otwiera zaufanego asystenta</string>
     <string name="settings_system_apk_download_helper_auto_batch">Pobieraj pliki APK automatycznie w trybie grupowym</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Sprawdza dla każdej aplikacji w kolejce najnowszą wersję obsługiwaną przez jej modyfikacje i pobiera ją za pomocą pierwszego zaufanego asystenta, jeśli pliku brakuje lub jest nieaktualny</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Automatycznie pobieraj niezweryfikowane pliki APK</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Pobiera również pliki APK, których podpisu Morphe nie może sprawdzić, przez co zmodyfikowany plik nie zostałby wykryty</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Brak plików</string>
     <string name="file_picker_read_error">Nie można odczytać tego folderu</string>

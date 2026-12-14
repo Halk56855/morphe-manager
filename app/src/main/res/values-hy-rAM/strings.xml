@@ -1379,6 +1379,8 @@ morphe_header_custom_dark.png
     <string name="settings_system_apk_download_helper_open_directly_description">Բաց է թողնում ներբեռնման հրահանգները և բացում վստահելի օգնականը</string>
     <string name="settings_system_apk_download_helper_auto_batch">Ավտոմատ ներբեռնել APK-ները խմբով</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Ստուգում է հերթի բոլոր հավելվածները՝ իրենց փաթեթների կողմից աջակցվող նորագույն տարբերակի համար, և ներբեռնում է այն առաջին վստահ օգնականի միջոցով, երբ այն բացակայում է կամ հնացած է</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Ավտոմատ ներբեռնել չվերիֆիկացված APK-ները</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Ներբեռնում է նաև այն APK-ները, որոնց ստորագրությունը Morphe-ը չի կարող ստուգել, അതിനാൽ փոփոխված ֆայլը չի հայտնաբերվի</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Այստեղ ֆայլեր չկան</string>
     <string name="file_picker_read_error">Չի հաջողվում կարդալ այս թղթապանակը</string>

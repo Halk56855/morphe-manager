@@ -1380,6 +1380,8 @@ Részletek: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Átlépi a letöltési útmutatót, és megnyitja a megbízható segítőt</string>
     <string name="settings_system_apk_download_helper_auto_batch">APK-k automatikus letöltése csomagban</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Ellenőrzi a sorban álló összes alkalmazást a foltok által támogatott legújabb verzió tekintetében, és letölti az első megbízható segéddelűvel, ha az hiányzik vagy elavult</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Ellenőrizetlen APK-k automatikus letöltése</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Az olyan APK-kat is letölti, amelyek aláírását a Morphe nem tud ellenőrizni, így a módosított fájlok nem lesznek észrevehetők</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Nincs itt fájl</string>
     <string name="file_picker_read_error">Nem lehet beolvasni ezt a könyvtárat</string>

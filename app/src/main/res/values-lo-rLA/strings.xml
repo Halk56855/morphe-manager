@@ -1379,6 +1379,8 @@ morphe_header_custom_dark.png
     <string name="settings_system_apk_download_helper_open_directly_description">ຂ້າມຄຳແນະນຳການດາວໂຫຼດ ແລະ ເປີດຕົວຊ່ວຍທີ່ເຊື່ອຖືໄດ້</string>
     <string name="settings_system_apk_download_helper_auto_batch">ດາວໂຫຼດ APK ແບບກຸ່ມອັດຕະໂນມັດ</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">ກວດສອບທຸກແອັບທີ່ຢູ່ໃນຄິວສຳລັບເວີຊັນຫຼ້າສຸດທີ່ patch ຂອງມັນຮອງຮັບ ແລະ ດາວໂຫຼດມັນດ້ວຍຕົວຊ່ວຍທີ່ເຊື່ອຖືໄດ້ທຳອິດ ເມື່ອມັນຂາດຫາຍໄປ ຫຼື ເປັນເວີຊັນເກົ່າ</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">ດາວໂຫລດ APK ທີ່ບໍ່ໄດ້ຮັບການຢືນຢັນໂດຍອັດຕະໂນມັດ</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">ຍັງດາວໂຫລດ APK ທີ່ Morphe ບໍ່ສາມາດກວດສອບລາຍເຊັນໄດ້, ດັ່ງນັ້ນ ໄຟລ໌ທີ່ຖືກດັດແກ້ຈະບໍ່ຖືກກວດພົບ</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">ບໍ່ມີໄຟລ໌ຢູ່ນີ້</string>
     <string name="file_picker_read_error">ບໍ່ສາມາດອ່ານໄດເລັກທໍຣີນີ້ໄດ້</string>

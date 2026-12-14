@@ -1379,6 +1379,8 @@ morphe_header_custom_dark.png
     <string name="settings_system_apk_download_helper_open_directly_description">Жүктөө боюнча нускамаларды өткөрүп жиберип, ишенимдүү жардамчыны ачат</string>
     <string name="settings_system_apk_download_helper_auto_batch">APK файлдарын топтүк түрдө автоматтык түрдө жүктөө</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Кезектеги ар бир колдонмонун патчтары колдогон эң акыркы версиясын текшерет жана ал жок болсо же эскирген болсо, аны биринчи ишенимдүү жардамчы аркылуу жүктөп алат</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Тастыкталбаган APK файлдарын автоматтык түрдө жүктөө</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Ошондой эле Morphe кол тамгасын текшере албаган APK файлдарын да жүктөйт, ошондуктан өзгөртүлгөн файл аныкталбайт</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Бул жерде файлдар жок</string>
     <string name="file_picker_read_error">Бул каталогду окуу мүмкүн эмес</string>

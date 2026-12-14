@@ -1379,6 +1379,8 @@ Imininingwane: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Iqeda imiyalelo yokulanda futhi ivula usizo olithembekile</string>
     <string name="settings_system_apk_download_helper_auto_batch">Landa ama-APK ngokuzenzakalelayo ngamaqoqo</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Ihlola wonke ama-app akulindile ukuze athole inguqulo yakamuva esekelwa ama-patches ayo, futhi iyilanda ngosizo lwesizalo sokuqala esithembekile lapho isishodile noma iselemuva</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Landa ama-APK angaqinisekiswanga ngokuzenzakalela</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Futhi ilanda ama-APK lapho uMorphe engakwazi ukuhlola isignesha sawo, ngakho ifayela elishintshiwe ngeke libonakale</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Azikho izifayela lapha</string>
     <string name="file_picker_read_error">Angeke kufundwe le ndlela</string>

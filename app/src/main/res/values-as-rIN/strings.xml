@@ -1379,6 +1379,8 @@ morphe_header_custom_dark.png
     <string name="settings_system_apk_download_helper_open_directly_description">ডাউনলোড নিৰ্দেশনাবোৰ বাদ দি বিশ্বাসযোগ্য হেল্পাৰটো খোল</string>
     <string name="settings_system_apk_download_helper_auto_batch">বেচত স্বয়ংক্ৰিয়ভাৱে APK ডাউনলোড কৰক</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">কিউত থকা প্ৰতিটো এপৰ বাবে ইয়াৰ পেচবোৰে সমৰ্থন কৰা শেৰূপ সংস্কৰণটো পৰীক্ষা কৰে আৰু ইয়াৰ অভাৱ অথবা পুৰণি সংস্কৰণ হোৱাৰ ক্ষেত্ৰত প্ৰথমটো বিশ্বাসযোগ্য সহায়কৰ সহায়ত ইয়াক ডাউনলোড কৰে</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">অবিবেৰিত APKসমূহ স্বয়ংক্ৰিয়ভাৱে ডাউনলোড কৰক</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">যিবোৰ APK-ৰ স্বাক্ষৰ Morphe-এ পৰীক্ষা কৰিব নোৱাৰে সেইবোৰো ডাউনলোড কৰে, যাৰ ফলত সংৰচনা পৰিবৰ্তন কৰা ফাইল ধৰা পৰিব নোৱাৰে</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">ইয়াত কোনো ফাইল নাই</string>
     <string name="file_picker_read_error">এই ডাইৰেক্টৰীটো পঢ়িব পৰা নাই</string>

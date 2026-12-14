@@ -68,6 +68,7 @@
     <string name="home_update_success">Aktualisierung der Quellen abgeschlossen</string>
     <string name="home_update_success_subtitle">Deine Quellen sind auf dem neuesten Stand</string>
     <string name="home_sources_are_loading"> Quellen werden geladen, bitte warten…</string>
+    <string name="home_sources_no_patches">Keine der aktivierten Quellen enthält Patches.</string>
     <string name="home_search_apps">Apps suchen</string>
     <string name="list_options_title">Sortieren und filtern</string>
     <string name="list_options_state_description">Sortiert nach %1$s, gefiltert nach %2$s</string>
@@ -1380,6 +1381,8 @@ Details: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Überspringt die Download-Anleitungen und öffnet die vertrauenswürdige Hilfs-App</string>
     <string name="settings_system_apk_download_helper_auto_batch">APKs automatisch im Batch herunterladen</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Prüft jede in der Warteschlange befindliche App auf die neueste Version, die von ihren Patches unterstützt wird, und lädt sie mit dem ersten vertrauenswürdigen Helper herunter, wenn sie fehlt oder veraltet ist</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Unverifizierte APKs automatisch herunterladen</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Lädt auch APKs herunter, deren Signatur Morphe nicht prüfen kann, sodass eine modifizierte Datei nicht erkannt würde</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Keine Dateien hier</string>
     <string name="file_picker_read_error">Kann dieses Verzeichnis nicht lesen</string>

@@ -1379,6 +1379,8 @@ Yksityiskohdat: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Ohittaa latausohjeet ja avaa luotettavan apuohjelman</string>
     <string name="settings_system_apk_download_helper_auto_batch">Lataa APK-tiedostot automaattisesti erissä</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Tarkistaa jokaisen jonossa olevan sovelluksen uusimman version, jota sen paikkaukset tukevat, ja lataa sen ensimmäisellä luotettavalla apuohjelmalla, jos se puuttuu tai on vanhentunut</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Lataa varmistamattomat APK-tiedostot automaattisesti</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Lataa myös APK-tiedostot, joiden allekirjoitusta Morphe ei voi tarkistaa, jolloin muokattua tiedostoa ei tunnistettaisi</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Täällä ei ole tiedostoja</string>
     <string name="file_picker_read_error">Tätä hakemistoa ei voida lukea</string>

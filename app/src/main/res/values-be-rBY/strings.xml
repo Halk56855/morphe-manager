@@ -1380,6 +1380,8 @@ morphe_header_custom_dark.png
     <string name="settings_system_apk_download_helper_open_directly_description">Прапускае інструкцыі па загрузцы і адкрывае даверанага памочніка</string>
     <string name="settings_system_apk_download_helper_auto_batch">Спампоўваць APK аўтаматычна пакіроўкамі</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Праверяе кожную праграму ў чарзе на наяўнасць найноўшай версіі, якую падтрымліваюць яе патчы, і спампліўвае яе з дапамогай першага давернага памочніка, калі яна адсутнічае або састарэла</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Спампаваць неправераныя APK аўтаматычна</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Таксама спампоўвае APK, подпіс якіх Morphe не можа праверыць, таму зменены файл не будзе выяўлены</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Тут няма файлаў</string>
     <string name="file_picker_read_error">Нельга прачытаць гэтую дырэкторыю</string>

@@ -1382,6 +1382,8 @@ morphe_header_custom_dark.png
     <string name="settings_system_apk_download_helper_open_directly_description">Пропуска инструкциите за изтегляне и отваря доверения помощник</string>
     <string name="settings_system_apk_download_helper_auto_batch">Автоматично изтегляне на APK файлове на пакети</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Проверява всяко приложение в опашката за най-новата версия, поддържана от неговите пачове, и я изтегля с първия доверен помощник, когато липсва или е остаряла</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Автоматично изтегляне на неверифицирани APK</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Изтегля и APK, чийто подпис Morphe не може да провери, така че модифициран файл няма да бъде открит</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Няма файлове тук</string>
     <string name="file_picker_read_error">Невъзможно е да се прочете тази директория</string>

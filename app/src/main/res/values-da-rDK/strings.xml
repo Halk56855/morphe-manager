@@ -1379,6 +1379,8 @@ Detaljer: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Springer download-instruktionerne over og åbner den betroede hjælper</string>
     <string name="settings_system_apk_download_helper_auto_batch">Download APK\'er automatisk i batch</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Kontrollerer alle apper i køen for den nyeste version, som deres patches understøtter, og downloader den med den første betroede hjælper, når den mangler eller er forældet</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Download ikke-verificerede APK\'er automatisk</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Downloader også APK\'er, hvis signatur Morphe ikke kan kontrollere, så en modificeret fil vil ikke blive opdaget</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Ingen filer her</string>
     <string name="file_picker_read_error">Kan ikke læse denne mappe</string>

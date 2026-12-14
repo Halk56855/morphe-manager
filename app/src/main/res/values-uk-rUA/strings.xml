@@ -1380,6 +1380,8 @@ morphe_header_custom_dark.png
     <string name="settings_system_apk_download_helper_open_directly_description">Пропускає інструкції із завантаження та відкриває довірений допоміжний застосунок</string>
     <string name="settings_system_apk_download_helper_auto_batch">Автоматично завантажувати APK пакетно</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Перевіряє кожен застосунок у черзі на наявність найновішої версії, яку підтримують його патчі, і завантажує її за допомогою першого довіреного помічника, якщо її немає або вона застаріла</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Автоматично завантажувати неперевірені файли APK</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Також завантажує файли APK, підпис яких Morphe не може перевірити, тому модифікований файл не буде виявлено</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Тут немає файлів</string>
     <string name="file_picker_read_error">Не вдалося прочитати цю теку</string>

@@ -1379,6 +1379,8 @@ morphe_header_custom_dark.png
     <string name="settings_system_apk_download_helper_open_directly_description">Татаж авах зааврыг алгасаад итгэмжлэгдсэн туслахыг нээнэ</string>
     <string name="settings_system_apk_download_helper_auto_batch">APK файлуудыг багцаар автоматаар татаж авах</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Дарааллын бүх апп-ыг нөхцөл бүрт дэмжигдэх хамгийн сүүлийн хувилбартай эсэхийг шалгаж, хэрэв байхгүй эсвэл хуучин байвал хамгийн эхний итгэмжлэгдсэн туслах ашиглан татаж авна</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Баталгаажаагүй APK-нуудыг автоматаар татаж авах</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Morphe-ийн шалгах боломжгүй гарын үсэгтэй APK-нуудыг мөн татаж авах тул өөрчлөлт оруулсан файлыг илрүүлж чадахгүй</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Энд файл байхгүй байна</string>
     <string name="file_picker_read_error">Энэхүү хавтсыг унших боломжгүй</string>

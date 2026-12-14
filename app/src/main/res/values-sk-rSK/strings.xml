@@ -1380,6 +1380,8 @@ Podrobnosti: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Preskočí pokyny na sťahovanie a otvorí dôveryhodného pomocníka</string>
     <string name="settings_system_apk_download_helper_auto_batch">Automaticky sťahovať súbory APK hromadne</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Kontroluje každú aplikáciu v poradí pre najnovšiu verziu, ktorú jej záplaty podporujú, a stiahuje ju pomocou prvého dôveryhodného pomocníka, ak chýba alebo je zastaraná</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Automaticky sťahovať neoverené súbory APK</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Sťahuje aj súbory APK, ktorých podpis Morphe nedokáže skontrolovať, takže modifikovaný súbor by nebol detekovaný</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Tu nie sú žiadne súbory</string>
     <string name="file_picker_read_error">Nie je možné prečítať tento adresár</string>

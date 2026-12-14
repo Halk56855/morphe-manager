@@ -1380,6 +1380,8 @@ morphe_header_custom_dark.png
     <string name="settings_system_apk_download_helper_open_directly_description">ڕێنماییەکانی داگرتن دەپەڕاندێت و یارمەتیدەری جێی متمانە دەکاتەوە</string>
     <string name="settings_system_apk_download_helper_auto_batch">داگرتنی APK-کان بە شێوەی خۆکار و بە کۆمەڵ</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">پشکنینی هەموو ئەپڵیکەیشنە ڕیزکراوەکان دەکات بۆ نوێترین وەشان کە پاتچەکانی پشتگیری دەکات و دایبەزێنێت بە یەکەم یاریدەدەری جێگەی متمانە کاتێک نەبووبێت یان کۆن بووبێت</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">داگراند کردنی ئۆتۆماتیکی APK-ـەکانی سەلمێنراو نەبوونی</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">هەروەها ئەو APK-انەش دابەزێنێت کە Morphe ناتوانێت واژۆیەکانیان بپشکنێت، بۆیە فایلێکی دەستکاری کراو نابێت دەستنیشان بکرێت</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">هیچ فایلێک لێرە نییە</string>
     <string name="file_picker_read_error">ناتوانرێت ئەم فۆڵدەرە بخوێندرێت</string>

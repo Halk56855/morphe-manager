@@ -1379,6 +1379,8 @@ morphe_header_custom_dark.png
     <string name="settings_system_apk_download_helper_open_directly_description">Παραλείπει τις οδηγίες λήψης και ανοίγει τον έμπιστο βοηθό</string>
     <string name="settings_system_apk_download_helper_auto_batch">Λήψη APK αυτόματα σε παρτίδα</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Ελέγχει κάθε εφαρμογή στην ουρά για την νεότερη έκδοση που υποστηρίζουν τα πακέτα διορθώσεών της και τη λήγει με τον πρώτο αξιόπιστο βοηθό όταν αυτή λείπει ή είναι παλιά</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Λήψη μη επαληθευμένων APK αυτόματα</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Κατεβάζει επίσης APK whose υπογραφή δεν μπορεί να ελέγξει το Morphe, επομένως ένα τροποποιημένο αρχείο δεν θα ανιχνευθεί</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Δεν υπάρχουν αρχεία εδώ</string>
     <string name="file_picker_read_error">Δεν είναι δυνατή η ανάγνωση αυτού του καταλόγου</string>

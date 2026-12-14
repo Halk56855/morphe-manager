@@ -1379,6 +1379,8 @@ Detalhes: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Salta as instruções de transferência e abre o assistente de confiança</string>
     <string name="settings_system_apk_download_helper_auto_batch">Transferir APKs automaticamente em lote</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Verifica cada app na fila para a versão mais recente que seus patches suportam e a baixa com o primeiro helper confiável quando estiver faltando ou desatualizada</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Baixar APKs não verificados automaticamente</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Também baixa APKs cuja assinatura o Morphe não consegue verificar, portanto, um arquivo modificado não seria detectado</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Nenhum ficheiro aqui</string>
     <string name="file_picker_read_error">Não é possível ler este diretório</string>

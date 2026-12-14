@@ -1379,6 +1379,8 @@ Detalii: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Omite instrucțiunile de descărcare și deschide helperul de încredere</string>
     <string name="settings_system_apk_download_helper_auto_batch">Descărcați APK-urile automat în lot</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Verifică fiecare aplicație din coadă pentru cea mai nouă versiune suportată de patch-urile sale și o descarcă cu primul helper de încredere atunci când aceasta lipsește sau este învechită</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Descărcați automat APK-urile neverificate</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">De asemenea, descarcă APK-urile a căror semnătură Morphe nu poate verifica, deci un fișier modificat nu ar fi detectat</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Nu există fișiere aici</string>
     <string name="file_picker_read_error">Nu se poate citi acest director</string>

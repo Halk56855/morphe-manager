@@ -1379,6 +1379,8 @@ morphe_header_custom_dark.png
     <string name="settings_system_apk_download_helper_open_directly_description">Заобилази упутства за преузимање и отвара поверљивог помоћника</string>
     <string name="settings_system_apk_download_helper_auto_batch">Автоматски преузми APK датотеке у групи</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Проверава сваку чекајућу апликацију за најновију верзију коју њени патчеви подржавају и преузима је помоћу првог поузданог помоћника када недостаје или је застарела</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Аутоматски преузми неверификоване APK датотеке</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Такође преузима APK датотеке чији Morphe не може проверити потпис, па модификована датотека неће бити детектована</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Нема фајлова овде</string>
     <string name="file_picker_read_error">Не могу да прочитам ову директорију</string>

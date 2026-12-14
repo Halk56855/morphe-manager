@@ -1379,6 +1379,8 @@ Ma’lumotlar: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Yuklab olish ko\'rsatmalarini tashlab o\'tadi va ishonchli yordamchini ochadi</string>
     <string name="settings_system_apk_download_helper_auto_batch">APK fayllarini guruhda avtomatik yuklab olish</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Navbatdagi har bir ilova uchun uning patchlari qo\'llab-quvvatlaydigan eng yangi versiyani tekshiradi va u yo\'q bo\'lsa yoki eskirgan bo\'lsa, birinchi ishonchli yordamchi orqali uni yuklab oladi</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Tasdiqlanmagan APK-larni avtomatik yuklab olish</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Shuningdek, Morphe imzosini tekshira olmaydigan APK-larni ham yuklab oladi, shuning uchun o\'zgartirilgan fayl aniqlanmasligi mumkin</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Bu yerda fayllar yo‘q</string>
     <string name="file_picker_read_error">Ushbu katalogdan o\'qib bo\'lmaydi</string>

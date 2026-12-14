@@ -1381,6 +1381,8 @@ morphe_header_custom_dark.png
     <string name="settings_system_apk_download_helper_open_directly_description">ダウンロード手順をスキップして、信頼できるヘルパーを開きます</string>
     <string name="settings_system_apk_download_helper_auto_batch">APKをバッチで自動的にダウンロードする</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">キューに登録されているすべてのアプリについて、パッチがサポートする最新バージョンを確認し、不足している場合やバージョンが古い場合に、最初の信頼できるヘルパーを使用してダウンロードします</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">未検証のAPKを自動的にダウンロードする</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Morpheが署名を確認できないAPKもダウンロードされるため、改ざんされたファイルが検出されない可能性があります</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">ファイルが見つかりません</string>
     <string name="file_picker_read_error">このディレクトリを読み取ることができません</string>

@@ -1379,6 +1379,8 @@ Xehetasunak: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Saltatu deskarga-instrukzioak eta irekitzen du konfiantza duen laguntzailea</string>
     <string name="settings_system_apk_download_helper_auto_batch">Deskargatu APKak automatikoki txoketan</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Herren egutegian dauden aplikazio guztiek bere patch-ek onartzen duten azken bertsioa duten ala ez egiaztatzen du, eta faltatzen badu edo zaharkatuta dagoenean, lehenengo helper fidagarriarekin deskargatzen du</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Deskargatu automatikoki egiaztatu gabeko APKak</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Morphek ezin dituen sinpatziak egiaztatu APKak ere deskargatzen ditu, beraz, fitxarru aldatua ez litzateke detektatuko</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Ez da fitxategirik hemen</string>
     <string name="file_picker_read_error">Ezin da direktorio hau irakurri</string>

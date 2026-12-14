@@ -1379,6 +1379,8 @@ Maelezo: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Ruka maelekezo ya kupakua na ufungue msaidizi anayeaminika</string>
     <string name="settings_system_apk_download_helper_auto_batch">Pakua APK kiotomatiki kwa pamoja</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Hukagua kila programu iliyowekwa kwenye foleni kwa ajili ya toleo jipya ambalo viraka vyake vinasupport na kuipakua kwa msaidizi wa kwanza anayeaminika inapokosekana au kuwa ya zamani</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Pakua APK zisizothibitishwa kiotomatiki</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Pia pakua APK ambazo saini yake Morphe haiwezi kukagua, hivyo faili iliyobadilishwa haitagundulika</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Hakuna faili hapa</string>
     <string name="file_picker_read_error">Huwezi kusoma folda hii</string>

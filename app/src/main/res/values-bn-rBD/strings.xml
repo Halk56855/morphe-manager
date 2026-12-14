@@ -1379,6 +1379,8 @@ morphe_header_custom_dark.png
     <string name="settings_system_apk_download_helper_open_directly_description">ডাউনলোড নির্দেশাবলী এড়িয়ে যায় এবং বিশ্বস্ত হেল্পারটি ওপেন করে</string>
     <string name="settings_system_apk_download_helper_auto_batch">ব্যাচ হিসেবে স্বয়ংক্রিয়ভাবে APK ডাউনলোড করুন</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">কিউ করা প্রতিটি অ্যাপের জন্য তার প্যাচগুলো সমর্থন করে এমন সর্বশেষ সংস্করণটি পরীক্ষা করে এবং সেটি অনুপস্থিত থাকলে বা পুরনো হলে প্রথম বিশ্বস্ত হেল্পারের মাধ্যমে ডাউনলোড করে</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">অপ্রমাণিত APK-গুলি স্বয়ংক্রিয়ভাবে ডাউনলোড করুন</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">সেই APK-গুলিও ডাউনলোড করে যেগুলোর সিগনেচার Morphe যাচাই করতে পারে না, তাই কোনো পরিবর্তিত ফাইল শনাক্ত করা যাবে না</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">এখানে কোনো ফাইল নেই</string>
     <string name="file_picker_read_error">এই ডিরেক্টরিটি পড়া সম্ভব নয়</string>

@@ -1379,6 +1379,8 @@ Podrobnosti: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Preskoči navodila za prenos in odpri zaupanja vreden pomočnik</string>
     <string name="settings_system_apk_download_helper_auto_batch">Samodejno prenesi APK v paketu</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Preveri vse vrstene aplikacije za najnovejšo različico, ki jo podpirajo njuni popravki, ter jo prenese z prvim zaupanim pomočnikom, če je aplikacija odsotna ali zastarela</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Samodejno naloži nepreverjene APK-je</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Naloži tudi APK-je, katerih podpisa Morphe ne more preveriti, zato spremenjena datoteka ne bi bila zaznana</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Ni datotek tukaj</string>
     <string name="file_picker_read_error">Ni mogoče prebrati te mape</string>

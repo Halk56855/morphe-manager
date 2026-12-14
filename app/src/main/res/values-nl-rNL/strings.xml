@@ -1379,6 +1379,8 @@ Details: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Slaat de downloadinstructies over en opent de vertrouwde helper</string>
     <string name="settings_system_apk_download_helper_auto_batch">APK\'s automatisch in batch downloaden</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Controleert elke app in de wachtrij op de nieuwste versie die door de patches wordt ondersteund en downloadt deze met de eerste vertrouwde helper wanneer deze ontbreekt of verouderd is</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Download niet-geverifieerde APK\'s automatisch</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Downloadt ook APK\'s waarvan Morphe de handtekening niet kan controleren, waardoor een gewijzigd bestand niet zou worden gedetecteerd</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Geen bestanden hier</string>
     <string name="file_picker_read_error">Kan deze map niet lezen</string>

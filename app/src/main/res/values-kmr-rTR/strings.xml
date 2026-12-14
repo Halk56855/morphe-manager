@@ -1379,6 +1379,8 @@ Detay: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Rênimayên daxistinê derbas dike û arîkarê bawerkirî veke</string>
     <string name="settings_system_apk_download_helper_auto_batch">APKyên bi kom otomatik daxistine</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Her aplikasyona li rêzê ji bo vêrsiyona herî nû ya ku patchên wê piştgirî didin kontrol dike û gava kêm be an jî kevneşop be, bi yekem alîkarê bawer kirî daxîze</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">APKyên neyê hatine pişkirin bi awayê otomatîk daxine</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Her wiha APKyên ku Morphe nikare îmzaya wan kontrol bike daxîne, lewma dosyeyeke guhertî nayê tespîtkirin</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Li vir pel nehatine dîtin</string>
     <string name="file_picker_read_error">Nikare vê peldankê bixwîne</string>

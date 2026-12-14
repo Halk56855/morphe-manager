@@ -1379,6 +1379,8 @@ Besonderhede: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Slaan die aflaai-instruksies oor en maak die vertroude helper oop</string>
     <string name="settings_system_apk_download_helper_auto_batch">Laai APK\'s outomaties in groepe af</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Kontroleer elke in die ry-toepassing vir die nuutste weergawe wat die kolle daarvan ondersteun en laai dit af met die eerste vertroude helper wanneer dit ontbreek of agterloop</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Laai ongeverifieerde APK\'s outomaties af</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Laai ook APK\'s af waarvan Morphe die handtekening nie kan kontroleer nie, dus sal \'n gewysigde lêer nie opgemerk word nie</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Geen lêers hier</string>
     <string name="file_picker_read_error">Kan hierdie vouer nie lees nie</string>

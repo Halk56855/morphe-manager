@@ -1379,6 +1379,8 @@ morphe_header_custom_dark.png
     <string name="settings_system_apk_download_helper_open_directly_description">የማውረጃ መመሪያዎችን ይዘልላል እና የታመነውን ረዳት ይከፍታል</string>
     <string name="settings_system_apk_download_helper_auto_batch">APKዎችን በጅምላ በራስ-ሰር አውርድ</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">በጥበቃ ዝርዝር ውስጥ ያሉ እያንዳንዱን መተግበሪያ ፓቾቹ የሚደግፉትን የቅርብ ጊዜ ስሪት እንዲያረጋግጥ ያደርጋል፣ እና ስሪቱ ከሌለ ወይም የቆየ ከሆነ በመጀመሪያው የታመነ ረዳት አማካኝነት ያወርደዋል</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">ያልተረጋገጡ APKዎችን በራስ-ሰር አውርድ</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Morphe ፊርማውን ሊያረጋግጥ የማይችላቸውን APKዎችም አውርዶ ያቀርባል፣ ስለዚህ የተሻሻለ ፋይል ቢኖር አይታወቅም</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">እዚህ ምንም ፋይሎች የሉም</string>
     <string name="file_picker_read_error">ይህንን ማህደር ማንበብ አይቻልም</string>

@@ -1379,6 +1379,8 @@ Detalls: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Omet les instruccions de descàrrega i obre l\'ajudant fiable</string>
     <string name="settings_system_apk_download_helper_auto_batch">Descarrega APKs automàticament en lots</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Comprova cada aplicació en cola per veure si hi ha una versió més recent que els seus mosaics suportin i la descarrega amb el primer ajudant fiable quan falti o estigui desactualitzada</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Descarregar APKs no verificats automàticament</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">També descarrega APKs on Morphe no pot comprovar la signatura, per la qual cosa no es detectaria un fitxer modificat</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">No hi ha fitxers aquí</string>
     <string name="file_picker_read_error">No es pot llegir aquest directori</string>

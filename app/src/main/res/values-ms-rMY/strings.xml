@@ -1380,6 +1380,8 @@ Butiran: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Melepasi arahan muat turun dan membuka pembantu yang dipercayai</string>
     <string name="settings_system_apk_download_helper_auto_batch">Muat turun APK secara automatik dalam kelompok</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Menyemak setiap aplikasi yang sedang dalam giliran untuk versi terbaharu yang disokong oleh tampalannya dan memuat turunnya dengan pembantu dipercayai pertama apabila ia tiada atau ketinggalan</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Muat turun APK yang tidak disahkan secara automatik</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Juga memuat turun APK yang tandatangannya tidak dapat diperiksa oleh Morphe, jadi fail yang diubah suai tidak akan dikesan</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Tiada fail di sini</string>
     <string name="file_picker_read_error">Tidak dapat membaca direktori ini</string>

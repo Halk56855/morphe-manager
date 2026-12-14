@@ -1378,6 +1378,8 @@ Sonraí: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Léim thar na treoracha íoslódála agus osclaíonn sé an cúntóir iontaofa</string>
     <string name="settings_system_apk_download_helper_auto_batch">Íoslódáil APKanna go huathoibríoch i mbaisceanna</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Déanann sé seiceáil ar gach aip atá sa scuaine chun an leagan is déanaí a fháil a thacaíonn a paistí leis, agus íoslódálann sé é leis an gcéad chúntóir iontaofa má tá sé ar iarraidh nó má tá leagan níos sine i gceist.</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Íoslódáil comhaid APK neamhfhíoraithe go huathoibríoch</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Íoslódálann sé comhaid APK freisin nach féidir le Morphe a síniú a sheiceáil; mar sin, ní bheadh ​​comhad modhnaithe braite.</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Níl aon chomhaid anseo</string>
     <string name="file_picker_read_error">Ní féidir an t-eolaire seo a léamh</string>

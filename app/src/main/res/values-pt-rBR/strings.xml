@@ -68,6 +68,7 @@
     <string name="home_update_success">Atualização de fontes concluída</string>
     <string name="home_update_success_subtitle">Suas fontes estão atualizadas</string>
     <string name="home_sources_are_loading">Carregando fontes, por favor aguarde…</string>
+    <string name="home_sources_no_patches">Nenhuma das fontes ativadas contém modificações</string>
     <string name="home_search_apps">Pesquisar aplicativos</string>
     <string name="list_options_title">Ordenar e filtrar</string>
     <string name="list_options_state_description">Ordenado por %1$s, filtrado por %2$s</string>
@@ -78,7 +79,7 @@
     <string name="home_app_filter_all">Todos</string>
     <string name="home_app_filter_not_patched">Sem modificações</string>
     <string name="home_app_filter_installed_not_patched">Instalado, não modificado</string>
-    <string name="home_app_filter_clones">Clones</string>
+    <string name="home_app_filter_clones">Clonados</string>
     <string name="home_app_grouping_none">Nenhum</string>
     <string name="home_app_sort_manual_hint">Pressione e segure um aplicativo, depois toque no botão de reordenar</string>
     <string name="home_app_sort_recommended">Recomendados</string>
@@ -113,9 +114,9 @@
     <!-- Humorous hype message with light nostalgia -->
     <string name="home_greeting_2">Pronto para tornar os aplicativos lendários novamente?</string>
     <!-- "Buckle up" referring to fastening your vehicle seat belt. A light-hearted joke to build excitement -->
-    <string name="home_greeting_3">Aperte os cintos, é hora de modificar</string>
+    <string name="home_greeting_3">Aperte os cintos, é hora de aplicar o patch</string>
     <!-- Sarcastic joke about blocking ads, intentionally over-the-top -->
-    <string name="home_greeting_4">Mais um dia, mais uma obra-prima com anúncios bloqueados</string>
+    <string name="home_greeting_4">Mais um dia, mais uma obra-prima sem anúncios</string>
     <!-- "Watch ads" refers to watching video ads in unpatched apps -->
     <string name="home_greeting_5">Quer ver anúncios? Nem eu</string>
     <!-- Friendly, slightly mischievous joke about controlling app behavior -->
@@ -129,46 +130,46 @@
     <!-- Light sarcasm, casual and tech-savvy humor -->
     <string name="home_greeting_10">Movido a cafeína e boas modificações</string>
     <!-- Morning greetings (5:00–11:59) -->
-    <string name="home_greeting_morning_1">Levante e modifique</string>
-    <string name="home_greeting_morning_2">Bom dia! Aplicativos não se modificarão sozinhos</string>
+    <string name="home_greeting_morning_1">Acorde e aplique patches</string>
+    <string name="home_greeting_morning_2">Bom dia! Os aplicativos não se atualizam sozinhos</string>
     <!-- Afternoon greetings (12:00–16:59) -->
-    <string name="home_greeting_afternoon_1">Bateu a preguiça da tarde? Modifique algo</string>
-    <string name="home_greeting_afternoon_2">Modificar depois do almoço bate diferente.</string>
-    <string name="home_greeting_afternoon_3">O turno da tarde: edição modificação</string>
+    <string name="home_greeting_afternoon_1">Bateu a preguiça da tarde? Aplique um patch em algo</string>
+    <string name="home_greeting_afternoon_2">Atualizações pós-almoço são outro nível</string>
+    <string name="home_greeting_afternoon_3">O turno da tarde: versão com melhorias</string>
     <!-- Evening greetings (17:00–21:59) -->
-    <string name="home_greeting_evening_1">Boa noite! Modificações à noite batem diferente</string>
+    <string name="home_greeting_evening_1">Boa noite! Atualizações à noite faz toda a diferença</string>
     <string name="home_greeting_evening_2">Hora de relaxar? Aplique uma modificação num aplicativo antes</string>
     <string name="home_greeting_evening_3">Fim do expediente? Modifique algo primeiro</string>
     <!-- Late night greetings (22:00–23:59) -->
-    <string name="home_greeting_late_night_1">Ainda acordado? Os aplicativos que precisam ser modificados também</string>
-    <string name="home_greeting_late_night_2">Sessão de modificação tarde da noite? Respeito</string>
-    <string name="home_greeting_late_night_3">Modo coruja noturna: ativado</string>
+    <string name="home_greeting_late_night_1">Ainda acordado? Os aplicativos que precisam ser corrigidos também</string>
+    <string name="home_greeting_late_night_2">Atualizando tarde da noite? Brabo!</string>
+    <string name="home_greeting_late_night_3">Modo coruja: ativado</string>
     <!-- Super late night greetings (0:00–4:59) -->
-    <string name="home_greeting_super_late_1">Horário de pico de modificações… aparentemente</string>
+    <string name="home_greeting_super_late_1">Horário de pico de atualizações… aparentemente</string>
     <string name="home_greeting_super_late_2">Não consegue dormir? Modifique algo</string>
-    <string name="home_greeting_super_late_3">Nessa altura do campeonato, fique acordado e modifique</string>
+    <string name="home_greeting_super_late_3">Nessa altura do campeonato, é melhor ficar acordado e atualizar</string>
     <string name="home_greeting_super_late_4">Você e os servidores, ambos acordados</string>
     <string name="home_greeting_super_late_5">Noturno e produtivo</string>
     <!-- Halloween greetings, shown instead of the ones above around October 31 -->
     <!-- Pun on "Trick or treat" -->
     <string name="home_greeting_halloween_1">Travessuras ou modificações?</string>
-    <string name="home_greeting_halloween_2">Sem fantasmas nestes APKs, nós verificamos</string>
-    <string name="home_greeting_halloween_3">Temporada assustadora, novas modificações</string>
+    <string name="home_greeting_halloween_2">Nada assombrando esses APKs, já verificamos tudo</string>
+    <string name="home_greeting_halloween_3">Temporada assustadora, patches novinhos em folha</string>
     <!-- Pun on "Something wicked this way comes", a line from Shakespeare's Macbeth -->
-    <string name="home_greeting_halloween_4">Algo perverso vem por aí com modificações</string>
+    <string name="home_greeting_halloween_4">Algo assustador se aproxima... e traz patches</string>
     <!-- Winter holiday greetings, shown instead of the ones above from late December to early January -->
-    <string name="home_greeting_winter_1">Boas festas, novas modificações</string>
+    <string name="home_greeting_winter_1">Boas festas, patches de presente</string>
     <!-- Pun on the song "Let It Snow! Let It Snow! Let It Snow!" -->
-    <string name="home_greeting_winter_2">Deixe nevar, deixe modificar</string>
+    <string name="home_greeting_winter_2">Deixe nevar, deixe aplicar patch</string>
     <string name="home_greeting_winter_3">Ano novo, novas modificações</string>
     <!-- Pun on "Dashing through the snow", the opening line of "Jingle Bells" -->
-    <string name="home_greeting_winter_4">Modificando pela neve</string>
+    <string name="home_greeting_winter_4">Bate o patch, pequenino</string>
     <!-- New Year greetings, shown instead of the ones above on December 31 and January 1 -->
     <string name="home_greeting_new_year_1">Feliz Ano Novo!</string>
     <string name="home_greeting_new_year_2">Contagem regressiva para novas modificações</string>
     <string name="home_greeting_new_year_3">Ano novo, mesmos aplicativos sem anúncios</string>
     <!-- Pun on the saying "Out with the old, in with the new" -->
-    <string name="home_greeting_new_year_4">Fora com as versões antigas, dentro com as novas</string>
+    <string name="home_greeting_new_year_4">Adeus versões antigas, olá versões novas</string>
     <!-- Home Screen - Sources Management -->
     <string name="sources_management_title">Fontes de modificações</string>
     <string name="sources_search">Pesquisar fontes e modificações</string>
@@ -177,7 +178,7 @@
     <string name="sources_sort_manual_hint">Pressione e segure uma fonte para reordenar</string>
     <string name="sources_sort_last_updated">Última atualização</string>
     <string name="sources_sort_enabled_first">Habilitados primeiro</string>
-    <string name="sources_patches_source_disabled_hint">Esta fonte está desativada. Suas modificações estão listadas para referência e não são aplicados</string>
+    <string name="sources_patches_source_disabled_hint">Esta fonte está desativada. Suas modificações estão listadas para referência e não são aplicadas</string>
     <string name="sources_management_open_in_browser">Abrir no navegador</string>
     <string name="sources_management_report_issue">Relatar um problema</string>
     <string name="sources_management_export_patches">Exportar arquivo de modificações</string>
@@ -189,22 +190,22 @@
     <string name="sources_apps_brought">Trazidos por esta fonte</string>
     <string name="sources_apps_left_out">Deixados de fora desta fonte</string>
     <!-- Under an app left out of a source that keeps its home screen card because the user has patched it -->
-    <string name="sources_apps_stays_patched">Mantido como modificado</string>
+    <string name="sources_apps_stays_patched">Mantido como patch</string>
     <!-- Marks an app (not a patch) the source started supporting since its app list was last opened -->
     <string name="sources_apps_new">Novo</string>
     <string name="sources_apps_new_apps">Trazer novos aplicativos</string>
     <!-- Under the Bring new apps switch in a source's app list, whichever way it is set. "It" is the patch source -->
     <string name="sources_apps_new_apps_description">Os aplicativos adicionados posteriormente aparecem na tela inicial</string>
-    <string name="sources_management_prerelease_toggle">Modificações pré-lançamento</string>
-    <string name="sources_management_prerelease_toggle_description">Recebe acesso antecipado a novas versões experimentais de modificações</string>
+    <string name="sources_management_prerelease_toggle">Pré-lançamento de patches</string>
+    <string name="sources_management_prerelease_toggle_description">Receber acesso antecipado a novas versões experimentais de patches</string>
     <string name="sources_prerelease_warning_title">Ativar modificações pré-lançamento?</string>
     <string name="sources_prerelease_warning_message">Compilações de pré-lançamento ainda estão em desenvolvimento. As modificações podem falhar ou corromper o aplicativo, e os recursos podem mudar sem aviso</string>
     <string name="expert_mode_unstable_notice">Modificações pré-lançamento ou experimentais podem ser instáveis</string>
     <string name="sources_management_experimental_versions_toggle">Versões experimentais do aplicativo</string>
     <string name="sources_management_experimental_versions_toggle_description">Mostra e modifica alvos de aplicativos experimentais</string>
     <!-- Actions of the panel for several selected sources at once -->
-    <string name="sources_management_prerelease_enable">Ativar modificações pré-lançamento</string>
-    <string name="sources_management_prerelease_disable">Desativar modificações pré-lançamento</string>
+    <string name="sources_management_prerelease_enable">Ativar patches pré-lançamento</string>
+    <string name="sources_management_prerelease_disable">Desativar patches pré-lançamento</string>
     <string name="sources_management_experimental_versions_enable">Ativar versões experimentais do aplicativo</string>
     <string name="sources_management_experimental_versions_disable">Desativar versões experimentais do aplicativo</string>
     <string name="sources_management_already_exists">Esta fonte já foi adicionada</string>
@@ -232,18 +233,18 @@
     <string name="sources_dialog_renamed">Renomeado para %s</string>
     <string name="sources_dialog_change_url">Altere a origem do download da modificação</string>
     <string name="sources_dialog_duplicate_name_error">Já existe uma fonte de modificações com esse nome</string>
-    <string name="sources_dialog_missing_error">Não foi possível atualizar esta fonte de modificações</string>
-    <string name="sources_dialog_add_source">Adicionar fonte de modificações</string>
+    <string name="sources_dialog_missing_error">Não foi possível atualizar esta fonte</string>
+    <string name="sources_dialog_add_source">Adicionar fonte</string>
     <string name="sources_dialog_delete_confirm_body">Isto não pode ser desfeito</string>
     <string name="sources_dialog_remote">Remoto</string>
     <string name="sources_dialog_remote_url">URL da origem</string>
     <string name="sources_dialog_remote_url_hint">Um repositório ou um link para um pacote de modificações .json. Cole vários de uma vez para adicionar todos.</string>
     <string name="sources_dialog_paste_no_links">Nenhum link encontrado na área de transferência</string>
     <string name="sources_dialog_local">Local</string>
-    <string name="sources_dialog_local_files">Selecione o arquivo da fonte de modificações</string>
+    <string name="sources_dialog_local_files">Selecione os arquivos da fonte de patches</string>
     <string name="sources_dialog_local_invalid_extension">O arquivo deve ter a extensão .mpp</string>
     <!-- %s is the name of the local source that another version of the same bundle replaces -->
-    <string name="sources_dialog_local_updates">Atualiza %s</string>
+    <string name="sources_dialog_local_updates">Atualizações %s</string>
     <string name="sources_dialog_url_valid">Repositório ou URL JSON válidos</string>
     <string name="sources_dialog_url_invalid">A URL deve apontar para um repositório GitHub, GitLab, Codeberg ou para um arquivo .json</string>
     <string name="sources_dialog_preinstalled">Pré-instalado</string>
@@ -272,22 +273,22 @@
     <string name="sources_patch_expert_badge_tooltip">Ative %1$s para incluir esta modificação manualmente</string>
     <!-- Home Screen - Dialog 1: APK Availability -->
     <string name="home_apk_availability_title">Precisa de ajuda para encontrar o APK?</string>
-    <string name="home_apk_availability_dialog_simple">Para aplicar as modificações no aplicativo &lt;b&gt;%s&lt;/b&gt;, você precisa do APK não modificado na versão:</string>
-    <string name="home_apk_availability_dialog_expert">Para modificar &lt;b&gt;%s&lt;/b&gt;, você precisa de um APK não modificado na versão:</string>
+    <string name="home_apk_availability_dialog_simple">Para aplicar o patch no &lt;b&gt;%s&lt;/b&gt;, você precisa dessa versão do APK sem patch:</string>
+    <string name="home_apk_availability_dialog_expert">Para aplicar patch no &lt;b&gt;%s&lt;/b&gt;, você precisa de um APK sem patch dessas versões:</string>
     <string name="home_apk_availability_recommended_label">Recomendado</string>
-    <string name="home_apk_availability_unpatched_label">Não modificado</string>
+    <string name="home_apk_availability_unpatched_label">Sem patch</string>
     <string name="home_apk_availability_incompatible_label">Incompatível</string>
     <!-- %1$s is the app name, %2$s the version of the unpatched app installed on the device, such as v21.18.164 -->
     <string name="home_apk_availability_newer_original">O %1$s original neste dispositivo é %2$s, mais recente do que as modificações suportam</string>
     <string name="home_apk_availability_find">Sim, me ajude a encontrá-lo</string>
     <string name="home_apk_availability_have">Não, eu já tenho</string>
     <string name="home_apk_helper_download">Usar um aplicativo auxiliar</string>
-    <string name="home_apk_helper_untrusted">Um aplicativo auxiliar está instalado, mas ainda não é confiado ainda, portanto, não é oferecido aqui</string>
+    <string name="home_apk_helper_untrusted">Um aplicativo auxiliar está instalado, mas não é confiável ainda, portanto, não é oferecido aqui</string>
     <string name="home_apk_helper_untrusted_action">Revisar auxiliares</string>
     <string name="home_apk_helper_title">Fazer o download com um aplicativo auxiliar</string>
-    <string name="home_apk_helper_description">O Morphe solicitará ao aplicativo auxiliar abaixo para fazer o download do APK original e devolver o arquivo de volta</string>
+    <string name="home_apk_helper_description">O Morphe solicitará que o aplicativo auxiliar abaixo baixe o APK original e devolva o arquivo</string>
     <!-- Label of a footer button beside "Cancel". Keep it short, a longer one moves the buttons onto two rows -->
-    <string name="home_apk_helper_continue">Abrir o aplicativo auxiliar</string>
+    <string name="home_apk_helper_continue">Abrir auxiliar</string>
     <string name="home_apk_helper_warning">Apenas continue se você confiar neste aplicativo auxiliar. O Morphe verifica o pacote, a versão e a assinatura de tudo o que receber antes de aplicar as modificações</string>
     <string name="home_apk_helper_warning_unverified">Apenas continue se você confiar neste aplicativo auxiliar. O Morphe não pode verificar a assinatura deste APK, portanto, um arquivo modificado não seria detectado</string>
     <string name="home_apk_helper_no_result">O aplicativo auxiliar não devolveu um APK</string>
@@ -314,23 +315,23 @@
     <string name="home_download_instructions_step2_part1">Role a página para baixo e pressione</string>
     <string name="home_download_instructions_step2_apkcube">Role a página para baixo, escolha a versão &lt;b&gt;%s&lt;/b&gt; e pressione</string>
     <string name="home_download_instructions_step2_generic">Role a página para baixo e pressione o botão de download</string>
-    <string name="home_download_instructions_step2_variant">Role a página para baixo e pressione o botão de download da principal &lt;b&gt;variante de APK&lt;/b&gt;</string>
+    <string name="home_download_instructions_step2_variant">Role a página da web para baixo e pressione o botão de download da &lt;b&gt;variante de APK&lt;b&gt; do topo</string>
     <string name="home_download_instructions_step2_search">Abra um resultado de pesquisa de um site de sua confiança</string>
     <string name="home_download_instructions_step2_search_note">O Morphe não se responsabiliza por esses sites. Ignore os que oferecem uma loja de aplicativos própria em vez de um arquivo APK</string>
     <string name="home_download_instructions_step3_search">Nesse site, baixe o APK da versão &lt;b&gt;%s&lt;/b&gt; e não a mais recente</string>
     <string name="home_download_instructions_step3_search_any">Nesse site, baixe o APK do aplicativo. É possível aplicar modificações em &lt;b&gt;Qualquer versão&lt;/b&gt;</string>
-    <string name="home_download_instructions_step2_github">Em &lt;b&gt;Assets&lt;/b&gt; da versão &lt;b&gt;%s&lt;/b&gt;, pressione o arquivo terminado em &lt;b&gt;.apk&lt;/b&gt;</string>
-    <string name="home_download_instructions_step2_github_latest">Em &lt;b&gt;Assets&lt;/b&gt; da versão mais recente, pressione o arquivo terminado em &lt;b&gt;.apk&lt;/b&gt;</string>
+    <string name="home_download_instructions_step2_github">Em &lt;b&gt;Assets&lt;/b&gt; da versão &lt;b&gt;%s&lt;/b&gt;, pressione o arquivo terminado em &lt;b&gt;.Apk&lt;/b&gt;;</string>
+    <string name="home_download_instructions_step2_github_latest">Em &lt;b&gt;Assets&lt;/b&gt; da versão mais recente, pressione o arquivo terminado em &lt;b&gt;.Apk&lt;/b&gt;;</string>
     <string name="home_download_instructions_step2_github_note">Se houver vários arquivos APK, escolha aquele com o nome %s ou o universal</string>
-    <string name="home_download_instructions_download_button_toast">Pressiona o botão \"download\" no site, e não aqui 😊</string>
+    <string name="home_download_instructions_download_button_toast">Pressione o botão \"download\" no site, não aqui 😊</string>
     <string name="home_download_instructions_download_button_toast_2">Ótimo! Agora clique em continuar e vá para o site 👆</string>
     <string name="home_download_instructions_download_button_toast_3">A prática leva à perfeição e você está chegando lá 💪</string>
     <string name="home_download_instructions_download_button_toast_4">Ainda não chegou… ainda não chegou… 🙈</string>
     <string name="home_download_instructions_download_button_toast_5">OK, respeito a dedicação 🫡</string>
-    <string name="home_download_instructions_download_button_toast_6">Agora você é um testador oficial de botões do Morphe 🏅</string>
-    <string name="home_download_instructions_step3">Aguarde o download terminar, e &lt;b&gt;não instale&lt;/b&gt; o APK</string>
-    <string name="home_download_instructions_step3_mount">Aguarde o download terminar, então &lt;b&gt;instale o APK&lt;/b&gt;</string>
-    <string name="home_download_instructions_step4">Depois da conclusão do download, volte para o Morphe</string>
+    <string name="home_download_instructions_download_button_toast_6">Agora você é o testador oficial de botões do Morphe 🏅</string>
+    <string name="home_download_instructions_step3">Espere terminar de baixar, e &lt;b&gt;não instale&lt;/b&gt; o APK</string>
+    <string name="home_download_instructions_step3_mount">Espere terminar de baixar, então &lt;b&gt;instale o APK&lt;/b&gt;</string>
+    <string name="home_download_instructions_step4">Depois que terminar de baixar, volte para o Morphe</string>
     <string name="home_download_instructions_step4_mount">Após instalar o APK original, volte para o Morphe</string>
     <string name="home_download_instructions_continue_to">Continuar para %s</string>
     <string name="home_download_instructions_destination">a página de download</string>
@@ -344,11 +345,11 @@
     <string name="home_recommended_version">Versão recomendada</string>
     <string name="home_selected_version">Versão selecionada</string>
     <string name="home_select_apk_title">Selecionar APK</string>
-    <string name="home_select_apk_description">"Modificações universais funcionam com qualquer aplicativo.
+    <string name="home_select_apk_description">"Patches universais funcionam com qualquer aplicativo.
 
 Escolha de onde obter o APK"</string>
     <string name="home_use_installed_app">Usar aplicativo instalado</string>
-    <string name="home_use_installed_app_description">Escolha um aplicativo já instalado neste dispositivo</string>
+    <string name="home_use_installed_app_description">Escolha um aplicativo já instalado</string>
     <string name="home_open_apk_file_description">Escolha um arquivo APK, APKM, APKS ou XAPK do armazenamento</string>
     <string name="home_installed_app_picker_title">Aplicativos instalados</string>
     <string name="home_installed_app_picker_empty">Nenhum aplicativo encontrado</string>
@@ -363,7 +364,7 @@ Escolha de onde obter o APK"</string>
     <string name="expert_mode_search">Procurar modificações</string>
     <string name="expert_mode_enable_all_universal_pending">Toque novamente para modificações universais</string>
     <string name="expert_mode_universal_all_warning_title">Ativar todas as modificações universais?</string>
-    <string name="expert_mode_universal_all_warning_message">Modificações universais não são testados juntos. Ativando todas de uma vez pode causar conflitos, falhas na modificação ou travamentos</string>
+    <string name="expert_mode_universal_all_warning_message">Modificações universais não são testadas juntas. Ativando todas de uma vez pode causar conflitos, falhas na modificação ou travamentos</string>
     <string name="expert_mode_recommended">Modificações recomendadas</string>
     <string name="expert_mode_reset_to_default_done">Modificações recomendadas aplicadas</string>
     <string name="expert_mode_selected_count">%1$s de %2$s selecionados</string>
@@ -377,14 +378,14 @@ Escolha de onde obter o APK"</string>
     <string name="expert_mode_no_results">Nenhuma modificação encontrada</string>
     <string name="expert_mode_selected_only">Apenas modificações selecionadas</string>
     <string name="expert_mode_selected_only_on">Exibindo apenas modificações selecionadas</string>
-    <string name="expert_mode_selected_only_off">Exibindo todas modificações</string>
+    <string name="expert_mode_selected_only_off">Exibindo todas as modificações</string>
     <string name="expert_mode_universal_patches">Modificações universais</string>
     <string name="expert_mode_new_patches">Novo</string>
     <string name="expert_mode_options_customized">Personalizado</string>
     <string name="expert_mode_patch_required_by_installer">Obrigatório para o destino de instalação selecionado</string>
     <string name="expert_mode_patch_unavailable_for_installer">Não disponível para o destino de instalação selecionado</string>
     <string name="expert_mode_multiple_sources_warning_title">Várias fontes de modificações selecionadas</string>
-    <string name="expert_mode_multiple_sources_warning_conflict">Modificações de fontes diferentes não são feitas para funcionar em conjunto e podem entrar em conflito ou quebrar o aplicativo</string>
+    <string name="expert_mode_multiple_sources_warning_conflict">Patches de fontes diferentes não são feitos para funcionar em conjunto e podem entrar em conflito ou quebrar o aplicativo</string>
     <!-- Home Screen - Home Sub-Dialogs -->
     <string name="home_invalid_signature_title">APK não verificado</string>
     <string name="home_invalid_signature_message">O APK selecionado para &lt;b&gt;%s&lt;/b&gt; não corresponde ao certificado de assinatura esperado. Ele pode ter sido modificado ou ser de uma fonte não confiável</string>
@@ -416,19 +417,19 @@ Para obter os melhores resultados, este aplicativo recomenda modificar um &lt;b&
     <string name="home_version_copied">Versão copiada</string>
     <!-- "Build" here refers to a specific compiled version of the app (versionCode) -->
     <string name="home_dialog_unsupported_version_build">Compilação %s</string>
-    <string name="home_dialog_unsupported_version_build_mismatch_description">Esta é um build diferente da mesma versão. As modificações exigem uma versão específica</string>
+    <string name="home_dialog_unsupported_version_build_mismatch_description">Esta é uma compilação diferente da mesma versão. As modificações exigem uma versão específica</string>
     <string name="home_dialog_wrong_package_title">Pacote selecionado incorreto</string>
     <string name="home_dialog_wrong_package_description">O APK selecionado não é para o aplicativo que você pretendia modificar</string>
     <string name="home_dialog_expected_package">Pacote esperado:</string>
     <string name="home_dialog_selected_package">Pacote selecionado:</string>
-    <string name="home_outdated_patches_dialog_title">As modificações podem estar desatualizados</string>
-    <string name="home_outdated_patches_dialog_message">Modificações mais recentes estão disponíveis, mas ainda não foram baixados</string>
-    <string name="home_outdated_patches_dialog_warning">Usar modificações desatualizadas pode resultar em um aplicativo quebrado</string>
-    <string name="home_outdated_patches_dialog_update_and_patch">Atualizar &amp; modificar</string>
-    <string name="home_low_disk_space_dialog_title">Pouco espaço em disco</string>
+    <string name="home_outdated_patches_dialog_title">Os patches podem estar desatualizados</string>
+    <string name="home_outdated_patches_dialog_message">Patches mais recentes disponíveis, mas ainda não foram baixados</string>
+    <string name="home_outdated_patches_dialog_warning">Usar patches desatualizadas pode resultar em um aplicativo quebrado</string>
+    <string name="home_outdated_patches_dialog_update_and_patch">Atualizar &amp; aplicar patch</string>
+    <string name="home_low_disk_space_dialog_title">Pouco espaço</string>
     <!-- "%1$s" is the free storage and "%2$s" the amount patching needs, both in gigabytes. -->
     <string name="home_low_disk_space_dialog_message">Apenas %1$s GB de espaço de armazenamento livre disponível. A aplicação de modificações requer pelo menos %2$s GB de espaço livre para funcionar corretamente.</string>
-    <string name="home_low_disk_space_dialog_warning">Prosseguir pode resultar em um erro de \"arquivo não encontrado\" ou um APK de saída corrompido</string>
+    <string name="home_low_disk_space_dialog_warning">Continuar pode resultar em um erro de \'arquivo não encontrado\' ou em um APK de saída corrompido</string>
     <string name="home_simple_bundle_select_title">Selecione a fonte de modificações</string>
     <string name="home_simple_bundle_select_remember">Sempre use esta fonte para este aplicativo</string>
     <!-- Color picker -->
@@ -500,7 +501,7 @@ Para obter os melhores resultados, este aplicativo recomenda modificar um &lt;b&
     <string name="batch_patch_planning">Preparando a fila…</string>
     <string name="batch_patch_preparing_next">Preparando o próximo aplicativo…</string>
     <string name="batch_patch_progress_counter">Aplicando modificação %1$s de %2$s</string>
-    <string name="batch_patch_summary">%1$s modificados · %2$s falharam · %3$s ignorados</string>
+    <string name="batch_patch_summary">%1$s Modificados · %2$s Falharam · %3$s Ignorados</string>
     <string name="batch_patch_saved_hint">Os APKs modificados foram salvos. Instale-os agora ou mais tarde a partir da tela inicial</string>
     <string name="batch_patch_not_kept_hint">Os APKs modificados não são mantidos. Instale-os ou exporte-os antes de fechar esta tela</string>
     <string name="batch_patch_multiple_sources">Alguns aplicativos combinam modificações de mais de uma fonte, o que pode causar conflitos</string>
@@ -532,7 +533,7 @@ Para obter os melhores resultados, este aplicativo recomenda modificar um &lt;b&
     <string name="batch_patch_policy_mount">Montar quando terminar</string>
     <string name="batch_patch_policy_mount_description">Monta cada aplicativo modificado assim que a fila terminar. Desativado deixa os APKs nesta tela</string>
     <string name="batch_patch_policy_install_mount">Instalar ou montar ao finalizar</string>
-    <string name="batch_patch_policy_install_mount_description">Instala ou cada aplicativo modificado assim que a fila terminar. Desativado deixa os APKs nesta tela</string>
+    <string name="batch_patch_policy_install_mount_description">Instala ou monta cada aplicativo modificado assim que a fila terminar. Desativar deixa os APKs nesta tela</string>
     <!-- Label of a footer button beside "Close". Keep it short, a longer one moves the buttons onto two rows -->
     <string name="batch_patch_start">Iniciar</string>
     <string name="batch_patch_stop_title">Parar a modificação em lote?</string>
@@ -541,7 +542,7 @@ Para obter os melhores resultados, este aplicativo recomenda modificar um &lt;b&
     <string name="batch_patch_install_all">Instalar tudo</string>
     <string name="batch_patch_install_failed">Falha ao instalar</string>
     <string name="batch_patch_in_progress">A modificação em lote já está em execução</string>
-    <string name="batch_patch_nothing_outdated">Todos os aplicativos modificados estão atualizados</string>
+    <string name="batch_patch_nothing_outdated">Todos os aplicativos com patch estão atualizados</string>
     <string name="batch_queue_add_action">Adicionar à fila</string>
     <string name="batch_queue_pending_subtitle">Toque para revisar e iniciar</string>
     <string name="batch_queue_clear_title">Limpar a fila?</string>
@@ -549,8 +550,8 @@ Para obter os melhores resultados, este aplicativo recomenda modificar um &lt;b&
     <string name="batch_queue_keep_title">Manter a fila?</string>
     <string name="batch_queue_keep_description">A fila fica na tela principal até você iniciar</string>
     <string name="batch_queue_keep">Manter</string>
-    <string name="shortcut_repatch_short">Reaplicar modificações</string>
-    <string name="shortcut_repatch_long">Refazer modificações dos aplicativos desatualizados</string>
+    <string name="shortcut_repatch_short">Reaplicar patch</string>
+    <string name="shortcut_repatch_long">Reaplicar patch nos aplicativos desatualizados</string>
     <string name="shortcut_check_updates_short">Verificar atualizações</string>
     <string name="shortcut_check_updates_long">Verificar atualizações de modificação</string>
     <!-- Home Screen - App Info Screen -->
@@ -561,25 +562,25 @@ Para obter os melhores resultados, este aplicativo recomenda modificar um &lt;b&
     <string name="home_app_info_delete_item_database">Entrada do banco de dados</string>
     <string name="home_app_info_delete_item_patched_apk">Arquivo APK modificado</string>
     <string name="home_app_info_delete_item_original_apk">Arquivo APK original</string>
-    <string name="home_app_info_delete_preservation_note">Sua seleção de modificações e opções serão preservadas para aplicações futuras</string>
+    <string name="home_app_info_delete_preservation_note">Sua seleção de patches e opções será preservada para aplicações futuras</string>
     <string name="home_app_info_patches_name_default">Modificações</string>
     <string name="home_app_info_patches_name_fallback">Sem nome</string>
-    <string name="home_app_info_patches_source_removed">Fonte de modificações removida</string>
+    <string name="home_app_info_patches_source_removed">Fonte removida</string>
     <string name="home_app_info_patches_replace_fail">Falha ao importar modificações: %s</string>
-    <string name="home_app_info_repatch_no_original_apk">APK original não encontrado. Não é possível modificar novamente este aplicativo</string>
+    <string name="home_app_info_repatch_no_original_apk">APK original não encontrado. Não é possível aplicar patch novamente neste aplicativo</string>
     <string name="home_app_info_original_package_name">Nome do pacote original</string>
     <string name="home_app_info_applied_patches">Modificações aplicados</string>
-    <string name="home_app_info_patch_source_used">Fonte de modificações utilizada</string>
+    <string name="home_app_info_patch_source_used">Fonte de patch utilizada</string>
     <string name="home_app_info_install_type_custom_installer">Instalador personalizado</string>
     <string name="home_app_info_install_type_system_installer">Instalador do sistema</string>
-    <string name="home_app_info_install_type_play_store">Instalação via Play Store</string>
-    <string name="home_app_info_install_type_root">Instalação root</string>
+    <string name="home_app_info_install_type_play_store">Instalação via Google Play</string>
+    <string name="home_app_info_install_type_root">Instalação com root</string>
     <string name="home_app_info_install_type_root_play_store">Instalação via Play Store com root</string>
-    <string name="home_app_info_install_type_shizuku_play_store">Instalação via Shizuku como Play Store</string>
-    <string name="home_app_info_patch_update_available">Atualização de modificações disponível</string>
-    <string name="home_app_info_patch_update_available_description">Existem modificações mais recentes para esta versão. Modifique novamente para obter as correções mais recentes</string>
+    <string name="home_app_info_install_type_shizuku_play_store">Instalação via Shizuku como Google Play</string>
+    <string name="home_app_info_patch_update_available">Atualização de patch disponível</string>
+    <string name="home_app_info_patch_update_available_description">Existem patches mais recentes para esta versão. Aplique novamente para obter as correções mais recentes</string>
     <string name="home_app_info_app_update_available">Atualização do aplicativo disponível</string>
-    <string name="home_app_info_app_update_available_description">As fontes de modificações suportam uma versão mais recente deste aplicativo. Modifique novamente para atualizá-lo</string>
+    <string name="home_app_info_app_update_available_description">As fontes suportam uma versão mais recente deste aplicativo. Aplique o patch novamente para atualizar</string>
     <string name="home_app_info_newest_supported_version">Mais recente suportado</string>
     <string name="home_app_info_version_move">Instalado %1$s, mais recente suportado %2$s</string>
     <string name="home_app_info_version_restore">Instalado %1$s, modificado %2$s</string>
@@ -1379,6 +1380,8 @@ Detalhes: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Pula as instruções de download e abre o assistente confiável</string>
     <string name="settings_system_apk_download_helper_auto_batch">Baixar APKs automaticamente em lote</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Verifica cada aplicativo na fila para a versão mais recente suportada por suas modificações e a baixa com o primeiro assistente confiável quando estiver ausente ou desatualizada</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Baixar APKs não verificados automaticamente</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Também baixa APKs cuja assinatura o Morphe não consegue verificar, portanto, um arquivo modificado não seria detectado</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Nenhum arquivo aqui</string>
     <string name="file_picker_read_error">Não é possível ler este diretório</string>

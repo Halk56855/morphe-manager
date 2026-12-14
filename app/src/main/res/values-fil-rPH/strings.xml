@@ -1379,6 +1379,8 @@ Mga Detalye: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Lalaktawan ang mga tagubilin sa pag-download at bubuksan ang pinagkakatiwalaang helper</string>
     <string name="settings_system_apk_download_helper_auto_batch">I-download ang mga APK nang automatic sa batch</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Sinusuri ang bawat nakapila na app para sa pinakabagong bersyon na suportado ng mga patch nito at idodownload ito gamit ang unang pinagkakatiwalaang helper kapag wala ito o luma na</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Awtomatikong i-download ang mga hindi beripikadong APK</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Nag-da-download din ng mga APK na ang lagda ay hindi masuri ng Morphe, kaya ang binagong file ay hindi matutukoy</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Walang mga file dito</string>
     <string name="file_picker_read_error">Hindi mabasa ang direktoryong ito</string>

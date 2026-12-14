@@ -1379,6 +1379,8 @@ Sīkāk: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Izlaiž lejupielādes norādījumus un atver uzticamo palīgu</string>
     <string name="settings_system_apk_download_helper_auto_batch">Automātiski lejupielādēt APK grupās</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Pārbauda katru rindā esošu lietotni, lai atrastu jaunāko versiju, ko atbalsta tās lapisi, un lejupielādē to, izmantojot pirmo uzticamo palīgu, ja tā trūkst vai ir novecotēja</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Automātiski lejupielādēt nepārbaudītas APK</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Tārpēc lejupielādē arī APK, kuru parakstu Morphe nevar pārbaudīt, tāpēc modificētu failu nevarētu atklāt</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Šeit nav failu</string>
     <string name="file_picker_read_error">Nevar izlasīt šo katalogu</string>

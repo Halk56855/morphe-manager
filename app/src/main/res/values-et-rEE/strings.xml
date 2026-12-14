@@ -1379,6 +1379,8 @@ Piltide mõõtmed peavad olema järgmised:
     <string name="settings_system_apk_download_helper_open_directly_description">Jätab allalaadimisjuhised vahele ja avab usaldatud abirakenduse</string>
     <string name="settings_system_apk_download_helper_auto_batch">Laadi APK-d automaatselt partiina alla</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Kontrollib iga järjekorra all oleva rakenduse puhul uusimat versiooni, mida selle parandused toetavad, ning laadib selle esimese usaldatud abilise abil alla, kui see puudub või on vananenud</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Laadi alla tõendamata APK-d automaatselt</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Laadib alla ka APK-d, mille allkirja Morphe ei saa kontrollida, mistõttu muudetud faili ei tuvastataks</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Siin pole faile</string>
     <string name="file_picker_read_error">Seda kataloogi ei õnnestunud lugeda</string>

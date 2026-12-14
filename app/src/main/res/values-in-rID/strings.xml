@@ -1380,6 +1380,8 @@ Rincian: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Melewati instruksi pengunduhan dan membuka pembantu terpercaya</string>
     <string name="settings_system_apk_download_helper_auto_batch">Unduh APK secara otomatis dalam batch</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Memeriksa setiap aplikasi dalam antrean untuk versi terbaru yang didukung oleh patch-nya dan mengunduhnya dengan helper terpercaya pertama saat versi tersebut hilang atau tertinggal</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Unduh APK yang tidak terverifikasi secara otomatis</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Juga mengunduh APK yang tanda tangannya tidak dapat diperiksa oleh Morphe, sehingga file yang dimodifikasi tidak akan terdeteksi</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Tidak ada berkas di sini</string>
     <string name="file_picker_read_error">Tidak dapat membaca direktori ini</string>

@@ -1379,6 +1379,8 @@ Išsami informacija: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Praleidžia atsisiuntimo instrukcijas ir atidaro patikimą pagalbiniką</string>
     <string name="settings_system_apk_download_helper_auto_batch">Automatiškai atsisiųsti APK grupiniai failai</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Tikrina kiekvieną eilėje esančią programėlę, ar yra naujausia jos pataisų palaikoma versija, ir atsisiunčia ją naudojant pirmąjį patikimą pagalbininką, jei jos trūksta arba ji yra senesnė</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Automatiškai atsisiųsti nepatikrintų APK</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Taip pat atsisiunčiami APK, kurių parašo \"Morphe\" negali patikrinti, todėl modifikuotas failas nebus aptiktas</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Čia nėra failų</string>
     <string name="file_picker_read_error">Nepavyksta perskaityti šio katalogo</string>

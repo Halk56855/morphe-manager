@@ -333,6 +333,8 @@
     <!-- Settings - System Tab - APK download helper -->
     <string name="settings_system_apk_download_helper_auto_batch">APK-களை தொகுப்பாகத் தானாகவே பதிவிறக்கவும்</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">வரிசையிடை உள்ள ஒவ்வொரு ஆப்-க்கும் அதன் பேட்ச்கள் ஆதரவளிக்கும் சமீபத்திய பதிப்பைச் சரிபார்த்து, அது விடுபட்டிருந்தாலோ அல்லது பழைய பதிப்பாக இருந்தாலோ முதல் நம்பகமான ஹெல்பர் மூலம் அதைப் பதிவிறக்கம் செய்கிறது</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">சரிபார்க்கப்படாத APK-களை தானாகவே பதிவிறக்கவும்</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Morphe-ஆல் சரிபார்க்க முடியாத கையொப்பம் கொண்ட APK-களையும் இது பதிவிறக்கும், எனவே மாற்றியமைக்கப்பட்ட கோப்பு கண்டறியப்படாது</string>
     <!-- File Picker -->
     <string name="file_picker_new_folder">புதிய கோப்புறை</string>
     <string name="file_picker_folder_name">கோப்புறை பெயர்</string>

@@ -1378,6 +1378,8 @@ Nánari upplýsingar: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Sleppir niðurhalsleiðbeiningunum og opnar treyst hjálparforrit</string>
     <string name="settings_system_apk_download_helper_auto_batch">Hlaða APK-skrám niður sjálfkrafa í hróp</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Athugar hverja biðraðaforrit fyrir nýjasta útgáfuna sem váðir hennar styðja og hleður henni niður með fyrsta trausta hjálparforritinu ef hún vantar eða er úrelt</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Sæktu óstaðstaðfestar APK-skrár sjálfkrafa</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Sækir einnig APK-skrár sem Morphe getur ekki staðfest undirskrift á, svo breyttar skrár myndu ekki vera greindar</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Engar skrár hér</string>
     <string name="file_picker_read_error">Ekki er hægt að lesa þessa möppu</string>

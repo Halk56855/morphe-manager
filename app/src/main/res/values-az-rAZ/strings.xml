@@ -68,6 +68,7 @@
     <string name="home_update_success">Mənbələri yeniləmə tamamlandı</string>
     <string name="home_update_success_subtitle">Mənbələriniz yenilənib</string>
     <string name="home_sources_are_loading">Mənbələr yüklənilir, xahiş olunur gözləyin...</string>
+    <string name="home_sources_no_patches">Aktivləşdirilmiş mənbələrin heç birində yamaqlar yoxdur </string>
     <string name="home_search_apps">Tətbiqləri axtar</string>
     <string name="list_options_title">Sırala və filtrlə</string>
     <string name="list_options_state_description">%1$s üzrə sıralanıb, %2$s üzrə filtrlənib</string>
@@ -1378,6 +1379,8 @@ Təfərrüatlar: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Yükləmə təlimatlarını ötürür və etibarlı köməkçini açır</string>
     <string name="settings_system_apk_download_helper_auto_batch">APK-ları avtomatik olaraq toplu şəkildə yüklə</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Növbədəki hər bir tətbiqi, yamaqların dəstəklədiyi ən yeni versiya üçün yoxlayır; əgər versiya çatışmırsa və ya köhnəlibsə, onu ilk etibarlı köməkçi vasitəsilə yükləyir</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Təsdiqlənməmiş APK-ları avtomatik yüklə</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Həmçinin Morphe-nin imzasını yoxlaya bilmədiyi APK-ları da yükləyir, buna görə də dəyişdirilmiş fayl aşkar edilməyəcək</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Burada fayl yoxdur</string>
     <string name="file_picker_read_error">Bu kataloqu oxumaq olmur</string>

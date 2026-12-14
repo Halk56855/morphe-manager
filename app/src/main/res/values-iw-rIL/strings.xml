@@ -1389,6 +1389,8 @@ drawable-xxhdpi: 387x144 פיקסלים
     <string name="settings_system_apk_download_helper_open_directly_description">מדלג על הוראות ההורדה ופותח את העוזר המהימן</string>
     <string name="settings_system_apk_download_helper_auto_batch">הורד קובצי APK באופן אוטומטי במקבץ</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">בודק עבור כל אפליקציה בתור את הגרסה החדשה ביותר שהתיקונים שלה תומכים בה, ומוריד אותה באמצעות העוזר המהימן הראשון כאשר היא חסרה או מיושנת</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">הורד קבצי APK שלא אומתו באופן אוטומטי</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">מוריד גם קבצי APK שהחתימה שלהם Morphe אינו יכול לבדוק, כך שקובץ שעבר שינוי לא יזוהה</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">אין קבצים כאן</string>
     <string name="file_picker_read_error">לא ניתן לקרוא תיקייה זו</string>

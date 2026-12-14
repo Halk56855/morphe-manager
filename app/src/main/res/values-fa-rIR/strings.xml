@@ -1379,6 +1379,8 @@ morphe_header_custom_dark.png
     <string name="settings_system_apk_download_helper_open_directly_description">دستورالعمل‌های دانلود را نادیده می‌گیرد و کمک‌کننده مورد اعتماد را باز می‌کند</string>
     <string name="settings_system_apk_download_helper_auto_batch">دانلود خودکار APKها به صورت دسته‌ای</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">هر اپلیکیشن در صف را برای جدیدترین نسخه‌ای که وصله‌هایش پشتیبانی می‌کنند بررسی می‌کند و در صورت نبودن یا قدیمی بودن، آن را با اولین کمکی مورد اعتماد دانلود می‌کند</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">دانلود خودکار APKهای تأیید نشده</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">همچنین APKهایی را که Morphe نمی‌تواند امضای آن‌ها را بررسی کند دانلود می‌کند، بنابراین فایل‌های تغییریافته شناسایی نخواهند شد</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">اینجا فایلی نیست</string>
     <string name="file_picker_read_error">خواندن این پوشه ممکن نیست</string>

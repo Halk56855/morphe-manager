@@ -1379,6 +1379,8 @@ morphe_header_custom_dark.png
     <string name="settings_system_apk_download_helper_open_directly_description">ข้ามคำแนะนำการดาวน์โหลดและเปิดตัวช่วยที่เชื่อถือได้</string>
     <string name="settings_system_apk_download_helper_auto_batch">ดาวน์โหลด APK แบบกลุ่มโดยอัตโนมัติ</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">ตรวจสอบแอปที่อยู่ในคิวทั้งหมดเพื่อหาเวอร์ชันล่าสุดที่แพตช์รองรับ และดาวน์โหลดด้วยตัวช่วยที่เชื่อถือได้เป็นอันดับแรกเมื่อไม่มีแอปหรือเวอร์ชันล้าสมัย</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">ดาวน์โหลด APK ที่ไม่ได้รับการตรวจสอบโดยอัตโนมัติ</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">ดาวน์โหลด APK ที่ Morphe ไม่สามารถตรวจสอบลายเซ็นได้ด้วยเช่นกัน ดังนั้นจึงจะไม่สามารถตรวจพบไฟล์ที่ถูกดัดแปลงได้</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">ไม่มีไฟล์อยู่ที่นี่</string>
     <string name="file_picker_read_error">ไม่สามารถอ่านไดเรกทอรีนี้ได้</string>

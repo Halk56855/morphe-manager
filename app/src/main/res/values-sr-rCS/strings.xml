@@ -1379,6 +1379,8 @@ Detalji: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Preskače uputstva za preuzimanje i otvara proverenog pomoćnika</string>
     <string name="settings_system_apk_download_helper_auto_batch">Automatski preuzimaj APK-ove u grupi</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Proverava svaku aplikaciju u redu čekanja za najnoviju verziju koju njeni zakrpe podržavaju i preuzima je pomoću prvog pouzdanog pomoćnika kada nedostaje ili je zastarela</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Automatski preuzimaj neproverene APK-ove</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Takođe preuzima APK-ove čiji potpis Morphe ne može da proveri, pa modifikovana datoteka neće biti detektovana</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Ovde nema datoteka</string>
     <string name="file_picker_read_error">Ne mogu da pročitam ovu direktoriju</string>

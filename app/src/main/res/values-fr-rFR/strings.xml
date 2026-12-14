@@ -1383,6 +1383,8 @@ Détails : %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Passe les instructions de téléchargement et ouvre l\'assistant de confiance</string>
     <string name="settings_system_apk_download_helper_auto_batch">Télécharger automatiquement les APK par lots</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Vérifie pour chaque application en attente la version la plus récente prise en charge avec ses patchs puis la télécharge avec le premier assistant de confiance lorsqu\'elle est manquante ou obsolète</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">Télécharger automatiquement les APK non vérifiés</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Télécharge également les APK dont Morphe ne peut pas vérifier la signature, ainsi un fichier modifié ne serait pas détecté</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Aucun fichier ici</string>
     <string name="file_picker_read_error">Impossible de lire ce répertoire</string>

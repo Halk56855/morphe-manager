@@ -1379,6 +1379,8 @@ morphe_header_custom_dark.png
     <string name="settings_system_apk_download_helper_open_directly_description">გამოტოვებს ჩამოტვირთვის ინსტრუქციებს და ხსნის სანდო დამხმარე პროგრამას</string>
     <string name="settings_system_apk_download_helper_auto_batch">APK-ების ავტომატური მასიური ჩამოტვირთვა</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">ამოწმებს რიგში არსებულ ყველა აპლიკაციას იმ უახლეს ვერსიაზე, რომელსაც მისი პატჩები უჭერენ მხარს და ჩამოტვირთვისას იყენებს პირველ სანდო დამხმარე პროგრამას, თუ ვერსია აკლია ან მოძველებულია</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable">გადმოწერეთ unverified APK-ები ავტომატურად</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">ასევე გადმოწერს APK-ებს, რომელთა ხელმოწერასაც Morphe ვერ ამოწმებს, ამიტომ მოდიფიცირებული ფაილი ვერ tespitდება</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">აქ ფაილები არ არის</string>
     <string name="file_picker_read_error">ამ დირექტორიის წაკითხვა შეუძლებელია</string>
